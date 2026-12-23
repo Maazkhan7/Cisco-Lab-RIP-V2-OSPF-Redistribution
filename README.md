@@ -12,6 +12,8 @@
 
 ## 🗺️ Network Topology
 
+![Network topology](screenshots/topology.png)
+
 ```
 RIP Domain:                          OSPF Domain (Area 0):
   BRANCH-A → VLAN 10, 20              BRANCH-C → VLAN 50, 60
@@ -272,17 +274,42 @@ show port-security interface fa0/1     ! Per-port sticky MAC detail
 ├── 📄 README.md
 ├── 📁 screenshots/
 │   ├── topology.png
-│   ├── isp-show-ip-route.png
-│   ├── router5-rip-hub.png
-│   ├── branch-d-oe1-routes.png
 │   ├── branch-c-ospf-detail.png
-│   ├── isp-ospf-neighbor.png
-│   ├── dhcp-8-pools.png
+│   ├── branch-d-oe1-routes.png
+│   ├── cross-protocol-ping.png
 │   ├── http-rip-and-ospf.png
-│   ├── port-security-violations.png
-│   └── cross-protocol-ping.png
+│   ├── isp-show-ip-route.png
+│   └── router5-rip-hub.png
 └── 📄 Project124.pkt
 ```
+
+---
+
+## 📸 Screenshots
+
+**Branch c OSPF detail**
+
+![Branch c OSPF detail](screenshots/branch-c-ospf-detail.png)
+
+**Branch d oe1 routes**
+
+![Branch d oe1 routes](screenshots/branch-d-oe1-routes.png)
+
+**Cross protocol ping**
+
+![Cross protocol ping](screenshots/cross-protocol-ping.png)
+
+**HTTP RIP and OSPF**
+
+![HTTP RIP and OSPF](screenshots/http-rip-and-ospf.png)
+
+**ISP show IP route**
+
+![ISP show IP route](screenshots/isp-show-ip-route.png)
+
+**Router5 RIP hub**
+
+![Router5 RIP hub](screenshots/router5-rip-hub.png)
 
 ---
 
